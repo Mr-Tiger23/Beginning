@@ -1,0 +1,2 @@
+# Beginning
+Become legend
